@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/libra-banner.svg?v=2" width="100%" alt="Animated Libra-inspired profile banner">
+<img src="./assets/libra-banner-v2.svg" width="100%" alt="Animated Libra-inspired profile banner">
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c9f277?style=for-the-badge&logo=google-chrome&logoColor=101210)](https://phannghia1019.github.io/)
 [![Repositories](https://img.shields.io/badge/PROJECTS-BROWSE-f1f0e9?style=for-the-badge&logo=github&logoColor=101210)](https://github.com/phannghia1019?tab=repositories)
