@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:101210,100:668b25&text=PHAN%20KHAC%20BAO%20NGHIA&fontSize=42&fontColor=f1f0e9&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20ENGINEER%20%E2%80%A2%20AUTOMATION%20%E2%80%A2%20DEVELOPER%20TOOLS&descSize=14&descAlignY=58" width="100%" alt="Profile banner">
+<img src="./assets/libra-banner.svg" width="100%" alt="Animated Libra-inspired profile banner">
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-c9f277?style=for-the-badge&logo=google-chrome&logoColor=101210)](https://phannghia1019.github.io/)
 [![Repositories](https://img.shields.io/badge/PROJECTS-BROWSE-f1f0e9?style=for-the-badge&logo=github&logoColor=101210)](https://github.com/phannghia1019?tab=repositories)
@@ -16,14 +16,6 @@ I build practical products across the web, automation, APIs, and developer tooli
 - **Exploring:** Go, distributed systems, AI workflows, and developer experience
 - **Working toward:** simple solutions to complex problems
 - **Based in:** Vietnam
-
-## A little cosmic context
-
-**Scorpio ♏ · Nhâm Ngọ (Water Horse) · Dương Liễu Mộc**
-
-A fun lens on how I work: curious enough to dig beneath the surface, persistent about getting the details right, and adaptable when an idea needs a new direction. I like turning that mix into thoughtful products that keep growing.
-
-<sub>Western zodiac and Vietnamese Can Chi / ngũ hành traditions — for fun, not a rulebook.</sub>
 
 ## Tech stack
 
