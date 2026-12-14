@@ -17,6 +17,14 @@ I build practical products across the web, automation, APIs, and developer tooli
 - **Working toward:** simple solutions to complex problems
 - **Based in:** Vietnam
 
+## A little cosmic context
+
+**Scorpio ♏ · Nhâm Ngọ (Water Horse) · Dương Liễu Mộc**
+
+A fun lens on how I work: curious enough to dig beneath the surface, persistent about getting the details right, and adaptable when an idea needs a new direction. I like turning that mix into thoughtful products that keep growing.
+
+<sub>Western zodiac and Vietnamese Can Chi / ngũ hành traditions — for fun, not a rulebook.</sub>
+
 ## Tech stack
 
 <div align="center">
