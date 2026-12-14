@@ -4,7 +4,7 @@
 
 <p align="left">
   <a href="https://phannghia1019.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit_My_Site-c9f277?style=for-the-badge&logo=github&logoColor=101210" alt="Portfolio"></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/Email-Get_in_Touch-f1f0e9?style=for-the-badge&logo=gmail&logoColor=101210" alt="Email"></a>
+  <a href="https://github.com/phannghia1019?tab=repositories"><img src="https://img.shields.io/badge/Projects-Browse_Repositories-f1f0e9?style=for-the-badge&logo=github&logoColor=101210" alt="Repositories"></a>
 </p>
 
 ## About
